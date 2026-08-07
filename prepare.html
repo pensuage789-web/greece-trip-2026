@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d4c73">
+  <meta name="description" content="希腊旅行行前核对、证件、行李与安全清单。">
+  <title>行前清单 · 爱琴海手记</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="greek.css">
+  <script defer src="app.js"></script>
+  <script defer src="journey.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="greek-key" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" alt=""><span class="brand-copy"><strong>爱琴海手记</strong><small>Aegean field notes</small></span></a>
+    <nav class="primary-nav" data-nav aria-label="主导航"><a href="index.html">行程</a><a href="routes.html">路线</a><a href="prepare.html" aria-current="page">行前</a><a href="notes.html">文化与提示</a><a href="budget.html">预算</a></nav>
+    <div class="header-actions"><button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="打开导航">☰</button><button class="icon-button" type="button" data-theme-toggle>☾</button></div>
+  </header>
+
+  <main id="main" class="site-main">
+    <section class="page-hero">
+      <div class="content-width page-hero-grid">
+        <div><span class="section-kicker">Pack with intent</span><h1 class="page-title">行前，不靠<br>临场记忆</h1></div>
+        <p class="page-lead">勾选状态只保存在当前浏览器。先处理红色的资料缺口，再准备海上、修道院、自驾和 8 段航班所需物品。</p>
+      </div>
+    </section>
+
+    <section class="section compact" id="urgent">
+      <div class="content-width">
+        <div class="section-head reveal">
+          <div><span class="section-kicker">Action required</span><h2 class="section-title">八项必须复核</h2></div>
+          <p class="section-intro">包含文件中的硬性要求，以及源文件没有答案或彼此不一致的地方；网页不保存订位号、护照号和私人联系方式。</p>
+        </div>
+        <div class="status-grid">
+          <article class="status-card reveal" data-index="01"><h3>10/5 返雅典时刻</h3><p>两张票据只确认 ZTH→ATH 与日期。用各自订位向 Aegean 核对同一航班、起飞时间和行李。</p></article>
+          <article class="status-card reveal" data-index="02"><h3>沉船湾团回程</h3><p>拿到准确航班后，要求团方书面确认回酒店时间；必须保证至少提前 2 小时到 ZTH。</p></article>
+          <article class="status-card reveal" data-index="03"><h3>另一位长途客票</h3><p>提供的长途出票文件只写了一位旅客。确认另一位的 PEK–BER–ATH 与返程完整出票。</p></article>
+          <article class="status-card reveal" data-index="04"><h3>租车与驾照</h3><p>实际租车公司需书面接受中国大陆驾照原件 + 指定翻译，并确认保险有效与异地还车。</p></article>
+          <article class="status-card reveal" data-index="05"><h3>签证表行程字段</h3><p>航线先在德国入境申根、10/8 从柏林离境；现有申请表相应字段不一致，请向签证中心确认处理方式。</p></article>
+          <article class="status-card reveal" data-index="06"><h3>柏林过夜</h3><p>确认行李是否直挂，并订 T1 步行酒店或睡眠舱；不要把约 18 小时中转当作普通候机。</p></article>
+          <article class="status-card reveal" data-index="07"><h3>国内段提前 3 小时</h3><p>电子客票要求至少提前 3 小时到机场：10/2 在 09:45 前到 ATH，10/4 在 12:00 前进入 CHQ 航站楼。</p></article>
+          <article class="status-card reveal" data-index="08"><h3>迈泰奥拉尚待预订</h3><p>资料中没有团单或 voucher；先确认 10/6 周二线路、集合点、开放修道院与返程时间。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="content-width check-layout">
+        <aside class="progress-panel reveal" aria-label="清单进度">
+          <span class="eyebrow" style="margin-bottom:8px">Trip readiness</span>
+          <div class="progress-ring" data-progress-ring><strong>0%</strong></div>
+          <p><span data-check-count>0/0</span> 项已完成<br>进度保存在当前设备</p>
+          <button class="pill-button no-print" type="button" data-print style="width:100%;margin-top:20px;color:#fff;border-color:rgba(255,255,255,.32)">打印清单</button>
+        </aside>
+
+        <div class="check-groups">
+          <section class="check-group reveal">
+            <h3>先订与先确认</h3>
+            <label class="journey-check"><input type="checkbox" data-check="flight-zth-ath"><span class="fake-check"></span><span>确认 10/5 ZTH→ATH 的航班号与起降时间<small>两位旅客分别核对，保留截图</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="shipwreck-buffer"><span class="fake-check"></span><span>让沉船湾团确认返程时间与提前离团方案<small>以最终航班倒推，不接受模糊的“傍晚返回”</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="longhaul-second"><span class="fake-check"></span><span>补齐另一位旅客的长途电子客票<small>逐段核对姓名拼写、日期与状态</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="domestic-three-hours"><span class="fake-check"></span><span>按电子客票要求，为两段国内航班保留提前 3 小时到机场<small>10/2 ATH 09:45 前；10/4 CHQ 12:00 前</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="ber-hotel"><span class="fake-check"></span><span>预订 BER T1 步行住宿 / napcabs<small>10/7 住一晚，10/8 13:55 起飞</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="meteora-voucher"><span class="fake-check"></span><span>预订并下载迈泰奥拉 voucher，确认 07:45 集合点<small>确认直达 coach / 接驳方式与返雅典时间</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="balos-ticket"><span class="fake-check"></span><span>预订 10/3 Kissamos–Gramvousa–Balos 船票<small>保存退改规则，确认至少提前 40 分钟报到</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="acropolis-ticket"><span class="fake-check"></span><span>购买 10/7 08:00 卫城定时票<small>卫城博物馆另购票，不要混为一张</small></span></label>
+          </section>
+
+          <section class="check-group reveal">
+            <h3>证件与租车</h3>
+            <label class="journey-check"><input type="checkbox" data-check="passport-visa"><span class="fake-check"></span><span>护照、申根签证、旅行保险电子版 + 纸质备份</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="visa-consistency"><span class="fake-check"></span><span>向签证中心核对“德国首入境 / 10 月 8 日离境”字段<small>保留咨询结果和行程解释材料</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="licence-original"><span class="fake-check"></span><span>中国驾照原件与租车方指定翻译件</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="rental-written"><span class="fake-check"></span><span>保存租车公司书面接受文件<small>包含合法出租、保险有效、异地还车</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="rental-insurance"><span class="fake-check"></span><span>确认玻璃、轮胎、底盘、道路救援范围<small>不把普通租车开入 Balos 土路</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="vouchers-offline"><span class="fake-check"></span><span>离线保存机票、酒店、车、船、团全部 voucher</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="emergency-copies"><span class="fake-check"></span><span>把证件副本分开存放，并共享给同行人</span></label>
+          </section>
+
+          <section class="check-group reveal">
+            <h3>海上与 Balos</h3>
+            <label class="journey-check"><input type="checkbox" data-check="weather-balos"><span class="fake-check"></span><span>10/2 晚与 10/3 早查希腊气象局风浪<small>海况取消服从船长与港务</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="weather-zante"><span class="fake-check"></span><span>10/4 晚与 10/5 早查扎金索斯船团通知</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="motion-meds"><span class="fake-check"></span><span>晕船药按说明提前服用</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="sea-shoes"><span class="fake-check"></span><span>防滑水鞋 / 防滑运动鞋</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="sun-kit"><span class="fake-check"></span><span>SPF50+、帽、太阳镜、晒后修复</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="dry-bag"><span class="fake-check"></span><span>防水袋、速干毛巾、泳衣与薄防风层</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="water-snacks"><span class="fake-check"></span><span>足量饮水、简餐、可回收垃圾袋</span></label>
+          </section>
+
+          <section class="check-group reveal">
+            <h3>迈泰奥拉与城市日</h3>
+            <label class="journey-check"><input type="checkbox" data-check="modest-men"><span class="fake-check"></span><span>男士长裤与有袖上衣</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="modest-women"><span class="fake-check"></span><span>女士过膝长裙 / 围裹裙与遮肩上衣<small>不要假设每座修道院都能借到衣物</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="cash-euros"><span class="fake-check"></span><span>€20–40 小额现金<small>修道院入场通常每座 €5，现金更稳妥</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="walking-shoes"><span class="fake-check"></span><span>磨合过的防滑运动鞋<small>卫城石面与修道院台阶都可能湿滑</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="small-daypack"><span class="fake-check"></span><span>城市日只带小背包<small>卫城不适合携带大包，酒店寄存行李</small></span></label>
+            <label class="journey-check"><input type="checkbox" data-check="layer"><span class="fake-check"></span><span>薄外套 / 披肩，应对长途巴士与山地温差</span></label>
+          </section>
+
+          <section class="check-group reveal">
+            <h3>电子、健康与离线</h3>
+            <label class="journey-check"><input type="checkbox" data-check="esim"><span class="fake-check"></span><span>eSIM / 漫游开通，记录客服方式</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="offline-maps"><span class="fake-check"></span><span>下载雅典、克里特、扎金索斯与 BER 离线地图</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="chargers"><span class="fake-check"></span><span>欧标转换插头、双口充电器、充电宝</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="meds"><span class="fake-check"></span><span>常用药、肠胃药、创可贴与个人处方药</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="bankcards"><span class="fake-check"></span><span>两张不同渠道银行卡 + 少量现金分开放</span></label>
+            <label class="journey-check"><input type="checkbox" data-check="emergency-112"><span class="fake-check"></span><span>记住欧盟紧急电话 112<small>免费、24/7，可使用英语</small></span></label>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="content-width">
+        <div class="section-head reveal"><div><span class="section-kicker">Baggage matrix</span><h2 class="section-title">行李额不是一套规则</h2></div><p class="section-intro">按最紧的一段打包，避免在 CHQ 临时重装。</p></div>
+        <div class="table-wrap reveal">
+          <table class="data-table">
+            <thead><tr><th>航段</th><th>手提</th><th>托运</th><th>实际动作</th></tr></thead>
+            <tbody>
+              <tr><td>ATH → HER · GQ212</td><td>每人 1 件 8 kg<br>55×40×20 cm</td><td>每人 1 件 15 kg</td><td>两人额度相同，正常分箱。</td></tr>
+              <tr><td>CHQ → ATH → ZTH</td><td>每人 1 件 8 kg<br>55×23×40 cm</td><td>无免费额度；资料仅显示一位加购 15 kg</td><td><strong>以 55×23×40 为全程手提上限</strong>；把两人的托运行李合并进已加购额度前先确认票规。</td></tr>
+              <tr><td>ZTH → ATH</td><td colspan="2">票据未显示行李规则</td><td>复核航班时一并截图行李额度。</td></tr>
+              <tr><td>国际长途段</td><td colspan="2">提供文件未列完整行李额度</td><td>到航空公司订单页逐人核对，不从国内段推断。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="content-width">
+        <div class="section-head reveal"><div><span class="section-kicker">Sleep ledger</span><h2 class="section-title">住宿接力</h2></div><p class="section-intro">酒店名和日期来自入住凭证；柏林为唯一缺口。</p></div>
+        <div class="table-wrap reveal">
+          <table class="data-table">
+            <thead><tr><th>日期</th><th>城市</th><th>住宿</th><th>注意</th></tr></thead>
+            <tbody>
+              <tr><td>10/1–2</td><td>雅典</td><td>Zeus Essence Wyndham Athens Residence</td><td>不可退改；税费可能到店支付。</td></tr>
+              <tr><td>10/2–4</td><td>Chania</td><td>Avra City Boutique Hotel</td><td>不可退款 / 不可修改；城市税到店付。</td></tr>
+              <tr><td>10/4–5</td><td>Zakynthos Town</td><td>Phoenix Hotel</td><td>不可退款 / 不可修改；含早餐，10/5 退房后寄存。</td></tr>
+              <tr><td>10/5–7</td><td>雅典</td><td>Grand Hyatt Athens</td><td>预订成功后不可取消；15:00 后入住、11:00 前退房；双早与到店费。</td></tr>
+              <tr><td>10/7–8</td><td>柏林 BER</td><td><strong>未提供 / 必须补订</strong></td><td>机场城 T1 步行酒店或 napcabs。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="content-width footer-grid"><div class="footer-mark">Έτοιμοι;<br>准备好了吗？</div><div class="footer-copy"><div class="footer-links"><a href="index.html">行程</a><a href="routes.html">路线</a><a href="notes.html">文化与提示</a></div><div>清单只保存在本机浏览器 · 不含敏感证件号码</div></div></div></footer>
+</body>
+</html>

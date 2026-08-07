@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d4c73">
+  <meta name="description" content="希腊旅行已知费用与可编辑预算板。">
+  <title>预算 · 爱琴海手记</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="greek.css">
+  <script defer src="app.js"></script>
+  <script defer src="journey.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="greek-key" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" alt=""><span class="brand-copy"><strong>爱琴海手记</strong><small>Aegean field notes</small></span></a>
+    <nav class="primary-nav" data-nav aria-label="主导航"><a href="index.html">行程</a><a href="routes.html">路线</a><a href="prepare.html">行前</a><a href="notes.html">文化与提示</a><a href="budget.html" aria-current="page">预算</a></nav>
+    <div class="header-actions"><button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="打开导航">☰</button><button class="icon-button" type="button" data-theme-toggle>☾</button></div>
+  </header>
+
+  <main id="main" class="site-main">
+    <section class="page-hero">
+      <div class="content-width page-hero-grid">
+        <div><span class="section-kicker">Known, unknown, editable</span><h1 class="page-title">只加总有凭据<br>或亲手填入的钱</h1></div>
+        <p class="page-lead">PDF 里的价格并不完整，因此这里不伪造“总预算”。已知金额按原币种列出；未知项可直接输入，并保存在当前浏览器。</p>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="content-width">
+        <div class="budget-totals reveal" aria-label="按币种汇总">
+          <div class="money-card"><small>人民币小计</small><strong>¥ <span data-total="CNY">0</span></strong></div>
+          <div class="money-card"><small>欧元小计</small><strong>€ <span data-total="EUR">0</span></strong></div>
+          <div class="money-card"><small>美元小计</small><strong>$ <span data-total="USD">0</span></strong></div>
+        </div>
+        <div class="callout reveal"><strong>不自动换汇</strong>汇率会变化，且 Grand Hyatt 到店费同时显示了 USD 34.56 与约 CNY 233.34；表中只把人民币等值计入，美元栏保留为参考，避免重复。</div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="content-width">
+        <div class="section-head reveal"><div><span class="section-kicker">Documented</span><h2 class="section-title">凭证中可见的金额</h2></div><p class="section-intro">“已知”不等于全程总价：长途机票只见一位旅客，其他酒店与国内段价格也未全部出现在所给文件中。</p></div>
+        <div class="table-wrap reveal">
+          <table class="data-table">
+            <thead><tr><th>项目</th><th>覆盖范围</th><th>币种</th><th>金额 / 可编辑</th><th>状态</th></tr></thead>
+            <tbody>
+              <tr><td>国际往返客票</td><td>仅提供文件中所列的一位旅客</td><td>CNY</td><td><input class="budget-input" type="number" min="0" step="0.01" name="intl-ticket-one" data-currency="CNY" value="7009" aria-label="国际往返客票人民币金额"></td><td><span class="status-tag warning">不是两人总额</span></td></tr>
+              <tr><td>Grand Hyatt Athens</td><td>1 间房 · 2 晚</td><td>CNY</td><td><input class="budget-input" type="number" min="0" step="0.01" name="grand-hyatt" data-currency="CNY" value="3436.92" aria-label="Grand Hyatt 人民币金额"></td><td><span class="status-tag">已预付</span></td></tr>
+              <tr><td>Grand Hyatt 到店费</td><td>凭证列 USD 34.56 ≈ CNY 233.34</td><td>CNY</td><td><input class="budget-input" type="number" min="0" step="0.01" name="grand-hyatt-fee-cny" data-currency="CNY" value="233.34" aria-label="Grand Hyatt 到店费人民币金额"></td><td><span class="status-tag warning">到店支付</span></td></tr>
+              <tr><td>到店费原币参考</td><td>不计入总额，避免与上项重复</td><td>USD</td><td><input class="budget-input" type="number" min="0" step="0.01" name="grand-hyatt-fee-usd" data-currency="USD" data-count="false" value="34.56" aria-label="Grand Hyatt 到店费美元参考"></td><td><span class="status-tag">仅参考</span></td></tr>
+              <tr><td>ZTH → ATH 客票</td><td>两位旅客合计，含其中一位选座</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="zth-ath" data-currency="EUR" value="227.06" aria-label="扎金索斯至雅典客票欧元金额"></td><td><span class="status-tag">已出票</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="content-width">
+        <div class="section-head reveal"><div><span class="section-kicker">Plan ahead</span><h2 class="section-title">可预见费用</h2></div><p class="section-intro">Balos 与门票按 2026 现行公开价预填；团费、租车和其他预订请按自己的订单修改。</p></div>
+        <div class="table-wrap reveal">
+          <table class="data-table">
+            <thead><tr><th>项目</th><th>估算逻辑</th><th>币种</th><th>金额 / 可编辑</th><th>备注</th></tr></thead>
+            <tbody>
+              <tr><td>Balos 客船 + 港口费</td><td>Cretan Daily Cruises 9/16–10/31 公布价：€40 × 2 人 + €1 × 2 人</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="balos-boat" data-currency="EUR" value="82" aria-label="Balos 客船欧元金额"></td><td>非统一票价，最终以出票为准</td></tr>
+              <tr><td>迈泰奥拉修道院</td><td>约 3 座 × €5 × 2 人</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="meteora-entry" data-currency="EUR" value="30" aria-label="迈泰奥拉门票欧元金额"></td><td>通常现金，不含团费</td></tr>
+              <tr><td>卫城 + 博物馆</td><td>按两人全价上限预留</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="athens-sites" data-currency="EUR" value="100" aria-label="雅典景点门票欧元金额"></td><td>符合减免条件则更低</td></tr>
+              <tr><td>克里特租车</td><td>两天、一地取异地还、完整保险</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="crete-car" data-currency="EUR" value="0" placeholder="待填" aria-label="克里特租车欧元金额"></td><td>书面确认驾照后再付款</td></tr>
+              <tr><td>燃油 / 停车 / 道路</td><td>HER→Chania、Kissamos 往返、CHQ</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="crete-road" data-currency="EUR" value="0" placeholder="待填" aria-label="克里特道路费用欧元金额"></td><td>保留加油小票</td></tr>
+              <tr><td>沉船湾一日团</td><td>两人已报团，但文件未给价格</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="navagio-tour" data-currency="EUR" value="0" placeholder="待填" aria-label="沉船湾团欧元金额"></td><td>确认返程时间与退改</td></tr>
+              <tr><td>迈泰奥拉一日团</td><td>计划参加，资料中未含订单或价格</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="meteora-tour" data-currency="EUR" value="0" placeholder="待填" aria-label="迈泰奥拉团欧元金额"></td><td>修道院票通常另付</td></tr>
+              <tr><td>BER 过夜</td><td>T1 步行酒店 / napcabs</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="ber-night" data-currency="EUR" value="0" placeholder="待填" aria-label="柏林过夜欧元金额"></td><td>资料中完全缺失</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="content-width">
+        <div class="section-head reveal"><div><span class="section-kicker">Daily envelope</span><h2 class="section-title">日常支出信封</h2></div><p class="section-intro">不强行给“人均每天”结论；按你们真实习惯填入总额，分币种保留。</p></div>
+        <div class="table-wrap reveal">
+          <table class="data-table">
+            <thead><tr><th>项目</th><th>建议覆盖</th><th>币种</th><th>金额 / 可编辑</th></tr></thead>
+            <tbody>
+              <tr><td>两人餐饮</td><td>雅典 3 天、克里特 2 天、扎金索斯 1 天、迈泰奥拉路餐</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="food" data-currency="EUR" value="0" placeholder="待填" aria-label="两人餐饮欧元金额"></td></tr>
+              <tr><td>城市交通 / 出租车</td><td>ATH 往返、ZTH 晚间、10/5 机场、迈泰奥拉集合点</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="local-transit" data-currency="EUR" value="0" placeholder="待填" aria-label="城市交通欧元金额"></td></tr>
+              <tr><td>到店税费</td><td>Zeus / Avra / Phoenix 等凭证注明的未含费用</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="hotel-local-fees" data-currency="EUR" value="0" placeholder="待填" aria-label="酒店到店税费欧元金额"></td></tr>
+              <tr><td>纪念品与咖啡</td><td>橄榄制品、奶酪、mandolato、明信片</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="souvenirs" data-currency="EUR" value="0" placeholder="待填" aria-label="纪念品欧元金额"></td></tr>
+              <tr><td>应急余量</td><td>行李、改签、提前离团接送等</td><td>EUR</td><td><input class="budget-input" type="number" min="0" step="0.01" name="buffer" data-currency="EUR" value="0" placeholder="待填" aria-label="应急余量欧元金额"></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="content-width">
+        <div class="card-grid">
+          <article class="note-card reveal"><span class="status-tag">不漏算</span><h3>当地税费</h3><p>三份 Agoda 酒店凭证均提示部分税费到店收取；Grand Hyatt 另列强制到店费。入住时索取收据。</p></article>
+          <article class="note-card reveal"><span class="status-tag warning">不重复</span><h3>原币与等值</h3><p>同一笔费用同时列 USD 与 CNY 等值时只计一次。网页不使用实时汇率，以免过时数字造成假精确。</p></article>
+          <article class="note-card reveal"><span class="status-tag danger">留余量</span><h3>最值得预留的风险</h3><p>10/5 一日团提前接回、BER 过夜、行李差额和海况改线，比多买一个景点门票更需要预算缓冲。</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="content-width footer-grid"><div class="footer-mark">Μέτρον ἄριστον.<br>适度最好。</div><div class="footer-copy"><div class="footer-links"><a href="index.html">行程</a><a href="prepare.html">行前</a><a href="notes.html#sources">来源</a></div><div>金额来自所给凭证与 2026 公开价 · 未知项不臆测</div></div></div></footer>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d4c73">
+  <meta name="description" content="希腊旅行的航班、自驾、船运、机场与一日团路线。">
+  <title>路线 · 爱琴海手记</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="greek.css">
+  <script defer src="app.js"></script>
+  <script defer src="journey.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="greek-key" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" alt=""><span class="brand-copy"><strong>爱琴海手记</strong><small>Aegean field notes</small></span></a>
+    <nav class="primary-nav" data-nav aria-label="主导航">
+      <a href="index.html">行程</a><a href="routes.html" aria-current="page">路线</a><a href="prepare.html">行前</a><a href="notes.html">文化与提示</a><a href="budget.html">预算</a>
+    </nav>
+    <div class="header-actions"><button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="打开导航">☰</button><button class="icon-button" type="button" data-theme-toggle>☾</button></div>
+  </header>
+
+  <main id="main" class="site-main">
+    <section class="page-hero">
+      <div class="content-width page-hero-grid">
+        <div><span class="section-kicker">From point to point</span><h1 class="page-title">路线，不留<br>模糊地带</h1></div>
+        <p class="page-lead">把机票、酒店、取还车、船班和集合点放进同一条时间轴。公里数与车程为规划值，出发当天以地图实时路况和运营方通知为准。</p>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="content-width">
+        <div class="route-map reveal" tabindex="0" aria-label="北京、柏林与希腊各地的示意路线图；窄屏可横向滚动">
+          <svg viewBox="0 0 1000 390" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">旅行路线示意图</title>
+            <desc id="map-desc">北京经柏林到雅典；从雅典飞伊拉克利翁，自驾至干尼亚，再经雅典往返扎金索斯、往返迈泰奥拉，最后从雅典经柏林回北京。</desc>
+            <path class="map-line" d="M90 92 C250 5 390 20 500 86"/>
+            <path class="map-line" d="M500 86 C525 145 535 193 520 238"/>
+            <path class="map-line" d="M520 238 C500 282 472 315 433 329"/>
+            <path class="map-line local" d="M433 329 C398 321 365 315 337 324"/>
+            <path class="map-line" d="M337 324 C390 300 455 270 520 238"/>
+            <path class="map-line" d="M520 238 C503 239 484 251 470 263"/>
+            <path class="map-line" d="M470 263 C490 272 511 260 520 238"/>
+            <path class="map-line local" d="M520 238 C516 202 501 169 482 149"/>
+            <path class="map-line local" d="M482 149 C506 170 525 202 520 238"/>
+            <path class="map-line" d="M520 238 C548 190 548 132 500 86"/>
+            <path class="map-line" d="M500 86 C385 5 245 -5 90 92"/>
+            <g><circle cx="90" cy="92" r="8"/><text x="74" y="69">北京</text><text class="map-label" x="60" y="116">PEK</text></g>
+            <g><circle cx="500" cy="86" r="8"/><text x="478" y="62">柏林</text><text class="map-label" x="483" y="111">BER</text></g>
+            <g><circle cx="520" cy="238" r="8"/><text x="537" y="243">雅典 ATH</text></g>
+            <g><circle cx="433" cy="329" r="8"/><text x="446" y="352">伊拉克利翁 HER</text></g>
+            <g><circle cx="337" cy="324" r="8"/><text x="254" y="349">干尼亚 CHQ</text></g>
+            <g><circle cx="470" cy="263" r="8"/><text x="389" y="251">扎金索斯 ZTH</text></g>
+            <g><circle cx="482" cy="149" r="8"/><text x="395" y="145">迈泰奥拉</text></g>
+            <text class="map-label" x="650" y="78">INTERNATIONAL ARC</text>
+            <text class="map-label" x="330" y="298">CRETE SELF DRIVE</text>
+            <text class="map-label" x="545" y="280">ATH HUB · ISLAND LEGS RETURN VIA ATH</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact" id="flights">
+      <div class="content-width">
+        <div class="section-head reveal">
+          <div><span class="section-kicker">Confirmed air legs</span><h2 class="section-title">航班链</h2></div>
+          <p class="section-intro">所有起降时刻均为当地时间。10/5 ZTH→ATH 是唯一缺时刻的航段，网页不会替你猜成“已确认”。</p>
+        </div>
+        <div class="leg-list reveal">
+          <div class="leg"><span class="code">HU489</span><div><strong>北京 PEK T2 → 柏林 BER T1</strong><p>10/1 · 长途段 · 资料中仅见其中一位旅客的出票凭证</p></div><time>02:40 → 06:45</time></div>
+          <div class="leg"><span class="code">A3821</span><div><strong>柏林 BER T1 → 雅典 ATH</strong><p>10/1 · 柏林为实际首个申根入境点</p></div><time>11:30 → 15:15</time></div>
+          <div class="leg"><span class="code">GQ212</span><div><strong>雅典 ATH → 伊拉克利翁 HER</strong><p>10/2 · Sky Express · 每人 15 kg 托运 + 8 kg 手提；09:45 前到 ATH</p></div><time>12:45 → 13:40</time></div>
+          <div class="leg"><span class="code">GQ253</span><div><strong>干尼亚 CHQ → 雅典 ATH</strong><p>10/4 · Sky Express · 12:00 前进入航站楼，后接 3h30 转机</p></div><time>15:00 → 16:00</time></div>
+          <div class="leg"><span class="code">A3 7052</span><div><strong>雅典 ATH → 扎金索斯 ZTH</strong><p>10/4 · 票面为 Aegean A3 7052 / Olympic Air 执飞</p></div><time>19:30 → 20:50</time></div>
+          <div class="leg" style="border-color:var(--terracotta)"><span class="code">TBC</span><div><strong>扎金索斯 ZTH → 雅典 ATH</strong><p>10/5 · 两位旅客票据分开，航班号与时间均未显示</p></div><time>必须向航司复核</time></div>
+          <div class="leg"><span class="code">A3822</span><div><strong>雅典 ATH → 柏林 BER T1</strong><p>10/7 · 预留 2h50 以上机场缓冲</p></div><time>17:50 → 19:45</time></div>
+          <div class="leg"><span class="code">HU490</span><div><strong>柏林 BER T1 → 北京 PEK T2</strong><p>10/8 起飞 · 10/9 抵达</p></div><time>13:55 → 05:00+1</time></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="crete-drive">
+      <div class="content-width">
+        <div class="section-head reveal">
+          <div><span class="section-kicker">Crete self drive</span><h2 class="section-title">克里特自驾，两条铺装主线</h2></div>
+          <p class="section-intro">主路线刻意把普通租车留在铺装道路上；Balos 的最后一段由客船完成。</p>
+        </div>
+        <div class="card-grid">
+          <article class="route-card reveal">
+            <span class="status-tag">10/2 · 约 145 km</span>
+            <h3>HER → Rethymno → Chania</h3>
+            <p>机场取车后沿 E75/A90 向西。Rethymno 只做 45–60 分钟旧港短停；若 15:30 仍未离开 HER，直接去 Chania。</p>
+            <a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Heraklion+International+Airport&amp;destination=Avra+City+Boutique+Hotel,+Chania&amp;waypoints=Rethymno+Old+Town&amp;travelmode=driving" target="_blank" rel="noopener">导航此线 ↗</a>
+          </article>
+          <article class="route-card reveal">
+            <span class="status-tag">10/3 · 约 43 km/程</span>
+            <h3>Chania → Kissamos Port</h3>
+            <p>约 45–60 分钟。所列运营商要求开航前至少 40 分钟报到；返港后再原路回 Chania。</p>
+            <a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Avra+City+Boutique+Hotel,+Chania&amp;destination=Port+of+Kissamos&amp;travelmode=driving" target="_blank" rel="noopener">导航到港口 ↗</a>
+          </article>
+          <article class="route-card reveal">
+            <span class="status-tag danger">10/4 · 还车</span>
+            <h3>Chania → CHQ Airport</h3>
+            <p>市区到机场约 25–35 分钟。10:15 取行李、最晚 10:45 离城；补油、还车并在 12:00 前进入航站楼。</p>
+            <a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Avra+City+Boutique+Hotel,+Chania&amp;destination=Chania+International+Airport&amp;travelmode=driving" target="_blank" rel="noopener">导航到 CHQ ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact" id="balos">
+      <div class="content-width">
+        <div class="section-head reveal">
+          <div><span class="section-kicker">Balos decision</span><h2 class="section-title">去 Balos，但不拿保险冒险</h2></div>
+          <p class="section-intro">把 10/3 作为 Balos 唯一主攻日；抵达方式要同时保留自驾自由度、租车合同效力与海况安全。</p>
+        </div>
+        <div class="comparison">
+          <article class="compare-card recommended reveal">
+            <span class="flag">主方案 · 推荐</span>
+            <h3>自驾到 Kissamos + 客船</h3>
+            <ul>
+              <li>Chania 出发走铺装路，普通租车风险最低。</li>
+              <li>通常串联 Gramvousa 与 Balos，Balos 停留约 2.5 小时。</li>
+              <li>Cretan Daily Cruises 公布的 2026/9/16–10/31 成人票参考 €40，另港口费；最终以出票为准。</li>
+              <li>缺点是海况取消、时间由船班固定。</li>
+            </ul>
+            <a class="text-link" href="https://www.cretandailycruises.com/explorecruises/gramvousabalos/prices.en.html" target="_blank" rel="noopener">运营商船价与规则 ↗</a>
+          </article>
+          <article class="compare-card reveal">
+            <span class="flag alternative">备选 · 有条件</span>
+            <h3>持证 4×4 接驳</h3>
+            <ul>
+              <li>只在客船停航、当天确有合规运营时考虑。</li>
+              <li>普通租车不要进入约 10 km 土路；多家条款会使保险失效。</li>
+              <li>若自己驾驶，必须获得供应商书面许可，并确认轮胎、玻璃、底盘保险。</li>
+              <li>停车后仍需约 1 km 步行，回程为上坡。</li>
+            </ul>
+            <a class="text-link" href="notes.html#sources">查看租车条款来源 →</a>
+          </article>
+        </div>
+        <div class="callout danger" style="margin-top:18px"><strong>天气备份</strong>10/3 后已没有可用改期日。若港务禁航且所有合规陆路接驳都取消，Balos 无法安全成行，只能改去 Falassarna + Kissamos / Polyrrinia；不要为“必须打卡”突破港务或保险规则。</div>
+      </div>
+    </section>
+
+    <section class="section" id="airports">
+      <div class="content-width">
+        <div class="section-head reveal">
+          <div><span class="section-kicker">Door to door</span><h2 class="section-title">机场、酒店与最后一公里</h2></div>
+          <p class="section-intro">用下面按钮在手机上打开导航；酒店地址旁可一键复制给司机。</p>
+        </div>
+        <div class="card-grid">
+          <article class="paper-card reveal">
+            <span class="status-tag">ATH · 10/1</span><h3>机场 → Zeus Essence</h3>
+            <p>大件行李优先出租车，约 35–50 分钟；地铁 M3 至 Syntagma 转 M2 到 Metaxourgeio 约 60–75 分钟。</p>
+            <button class="copy-button" type="button" data-copy="Zeus Essence Wyndham Athens Residence, 2-4 Achilleos Street & Platias, Athens 10437">复制酒店地址</button>
+          </article>
+          <article class="paper-card reveal">
+            <span class="status-tag">ZTH · 10/4</span><h3>机场 → Phoenix Hotel</h3>
+            <p>20:50 抵达时公交已结束，出租车约 10–15 分钟。不要在深夜安排岛内远距离游览。</p>
+            <button class="copy-button" type="button" data-copy="Phoenix Hotel, Plateia Solomou 2, Zakynthos Town 29100">复制酒店地址</button>
+          </article>
+          <article class="paper-card reveal">
+            <span class="status-tag">CHQ · 10/2–4</span><h3>Avra City Boutique Hotel</h3>
+            <p>抵达后先短停卸行李，再按前台指示停车；不要默认旧城边缘有专属免费车位。</p>
+            <button class="copy-button" type="button" data-copy="Avra City Boutique Hotel, 23 Tzanakaki Street, Chania 73134">复制酒店地址</button>
+          </article>
+          <article class="paper-card reveal">
+            <span class="status-tag">ATH · 10/5–7</span><h3>Grand Hyatt Athens</h3>
+            <p>10/5 15:00 后入住、10/7 11:00 前退房；退房后寄存行李，13:15 回酒店取走。</p>
+            <button class="copy-button" type="button" data-copy="Grand Hyatt Athens, Leof. Andrea Siggrou 115, Athina">复制酒店地址</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact" id="meteora">
+      <div class="content-width">
+        <div class="paper-card reveal">
+          <div class="section-head" style="margin-bottom:20px">
+            <div><span class="section-kicker">10/6 · Tuesday</span><h2 class="section-title" style="font-size:clamp(2.2rem,5vw,4.5rem)">迈泰奥拉团的正确预期</h2></div>
+            <p class="section-intro">所列产品参考：约 07:45 集合、08:00 发车，12:30 午餐、13:30–17:30 导览、18:00 返程、22:30 左右回雅典。最终以团方 voucher 为准。</p>
+          </div>
+          <div data-route-tabs>
+            <div class="route-tabs" role="group" aria-label="迈泰奥拉信息切换">
+              <button class="route-tab is-active" type="button" data-route-tab="meteora-open">当日开放</button>
+              <button class="route-tab" type="button" data-route-tab="meteora-wear">着装与体力</button>
+              <button class="route-tab" type="button" data-route-tab="meteora-pack">随身物品</button>
+            </div>
+            <div class="route-panel" id="meteora-open" data-route-panel><strong>Great Meteoron 周二闭馆。</strong>团方通常仍可从观景点看 6 座外观，并按当天开放进入约 3 座，例如 Varlaam、Roussanou、St. Stephen。每座通常 €5 现金。</div>
+            <div class="route-panel" id="meteora-wear" data-route-panel hidden><strong>修道院是持续使用的宗教场所。</strong>男士避免短裤与背心；女士准备过膝长裙并遮肩。石阶较多，穿防滑运动鞋，膝盖不适者提前告知导游。</div>
+            <div class="route-panel" id="meteora-pack" data-route-panel hidden><strong>轻装但别空手。</strong>€20 小额现金、水、简餐、晕车药、薄外套、耳机与充电宝。当天不再叠加雅典夜游。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact" id="berlin">
+      <div class="content-width">
+        <div class="section-head reveal">
+          <div><span class="section-kicker">18h10 at BER</span><h2 class="section-title">柏林过夜，不做硬扛方案</h2></div>
+          <p class="section-intro">BER 官方列出两家 T1 正对面的步行酒店，也提供 U1 层睡眠舱。先查行李是否直挂，再选住宿。</p>
+        </div>
+        <div class="card-grid">
+          <article class="route-card reveal"><span class="status-tag">首选</span><h3>IntercityHotel BER</h3><p>位于 Airport City，T1/T2 步行可达；适合第二天 10:30 左右回柜台。</p><a class="text-link" href="https://ber.berlin-airport.de/en/cafes-shops-service/sgs-poi/166-intercity-t1.html" target="_blank" rel="noopener">BER 官方页面 ↗</a></article>
+          <article class="route-card reveal"><span class="status-tag">同区</span><h3>Steigenberger Airport Hotel</h3><p>与 IntercityHotel 一样在 T1 前的 Airport City。按价格和退改选其一。</p><a class="text-link" href="https://ber.berlin-airport.de/en/selected-for-you/businesstravel.html" target="_blank" rel="noopener">BER 酒店总览 ↗</a></article>
+          <article class="route-card reveal"><span class="status-tag warning">轻量备选</span><h3>napcabs 睡眠舱</h3><p>位于 T1 车站 U1 层；隐私比候机椅好，但空间和库存有限，需提前查可用性。</p><a class="text-link" href="https://ber.berlin-airport.de/en/cafes-shops-service/sgs-poi/195-napcabs-sleeping-cabins-t1.html" target="_blank" rel="noopener">BER 官方页面 ↗</a></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="content-width footer-grid"><div class="footer-mark">Σιγά-σιγά.<br>慢慢来。</div><div class="footer-copy"><div class="footer-links"><a href="index.html">行程</a><a href="prepare.html">行前</a><a href="notes.html#sources">来源</a></div><div>距离与车程为规划值 · 出发当天以实时交通为准</div></div></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Aegean journey mark">
+  <rect width="64" height="64" rx="18" fill="#0d4c73"/>
+  <path d="M12 40c8-8 15-8 22 0s14 8 22 0" fill="none" stroke="#f4eedf" stroke-width="3" stroke-linecap="round"/>
+  <path d="M13 28h10V18h10v10h10V18h9" fill="none" stroke="#d8a744" stroke-width="3" stroke-linecap="square"/>
+  <circle cx="48" cy="40" r="3" fill="#b85f43"/>
+</svg>
